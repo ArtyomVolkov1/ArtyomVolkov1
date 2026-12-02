@@ -17,10 +17,12 @@ Here are some ideas to get you started:
 -🔭 Я ищу работу фронтенд-разработчиком - удаленно или в офисе в Санкт-Петербурге.
 -📄 Мое резюме: [Hexlet CV](https://cv.hexlet.io/ru/resumes/2417)
 
-I'm a  Developer.
+I'm a  Devops.
 
 -📧 Моя почта: artemvolk2099@yandex.ru
 -->
+I'm a  Devops.
+
 ## My tech stack
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
